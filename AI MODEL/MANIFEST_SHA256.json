@@ -1,0 +1,527 @@
+[
+  {
+    "path": "API_README.md",
+    "bytes": 1856,
+    "sha256": "6d22c6f98fde9817060b92c51577a9abcec05c5c99e9e659d339976fe93fda5b"
+  },
+  {
+    "path": "api/__init__.py",
+    "bytes": 39,
+    "sha256": "2a0630f9c9b70ac2fe511dd2b2f687c27bd731f9d61bba1a9d580d92fb66048c"
+  },
+  {
+    "path": "api/main.py",
+    "bytes": 9744,
+    "sha256": "91d8cd5c741b4c10b50eaee3ab237e647080b2df01148a95aac5bee2b0bafffc"
+  },
+  {
+    "path": "outputs/checkpoints/eupe_finetune_512_ratio_mild_v7/best.pt",
+    "bytes": 86571055,
+    "sha256": "9173f9faf91a81e702cc7af6ecb2599652e2b36da03494f861e4e3f15295111d"
+  },
+  {
+    "path": "requirements-api.txt",
+    "bytes": 203,
+    "sha256": "fbe48b2de08b85ebf7538d60135d9ca888eceb3f0b5f61fdf468a8ab8460ca2a"
+  },
+  {
+    "path": "scripts/finetune_eupe_v7.py",
+    "bytes": 18875,
+    "sha256": "496caf85e57cf8a116ca9024d897377daecceaf0feead2cd6e7e5927ac06c2f7"
+  },
+  {
+    "path": "src/dataset.py",
+    "bytes": 2587,
+    "sha256": "7dc18a7e513863c6d0b1abd2dcdb5a35f72ba42c24411f9fcd6136fe6162decf"
+  },
+  {
+    "path": "src/models/movar_eupe.py",
+    "bytes": 2051,
+    "sha256": "284d71d2ba2fceb3e536a307f5cbb915664229365ef3e6ffbefd63bbf5a46501"
+  },
+  {
+    "path": "third_party/EUPE/.docstr.yaml",
+    "bytes": 87,
+    "sha256": "52e442d0a1f0983a9496dac205b2b1fc1aba09f8f97475f5000f11725aa00c92"
+  },
+  {
+    "path": "third_party/EUPE/.gitignore",
+    "bytes": 221,
+    "sha256": "e6e7a5ded8519d3bddbb33650a5ff3512fef6ac45394105fd22f09f15c3e2c4e"
+  },
+  {
+    "path": "third_party/EUPE/CODE_OF_CONDUCT.md",
+    "bytes": 3537,
+    "sha256": "b161b3e2ec4712ebf69efc38ef796d2c701a323aac51cf11759d38e9c56c39bd"
+  },
+  {
+    "path": "third_party/EUPE/CONTRIBUTING.md",
+    "bytes": 1238,
+    "sha256": "a9c75e767ad0750d16e7da85d447cc1d6a0e9392d9a2c339f16bad075de85527"
+  },
+  {
+    "path": "third_party/EUPE/LICENSE.md",
+    "bytes": 11501,
+    "sha256": "363d326fed0d13fd2418039c6f4bb56a809b0e316aaae3d5222d395581060288"
+  },
+  {
+    "path": "third_party/EUPE/README.md",
+    "bytes": 12502,
+    "sha256": "88024d8c85f5580cb99d54a47566e29926490c5881cd09de1596a9557669b58c"
+  },
+  {
+    "path": "third_party/EUPE/conda.yaml",
+    "bytes": 359,
+    "sha256": "2dce0e442b723196b788a4990bc300dbed86651f0aa51a1eeab238a26ab9a4a1"
+  },
+  {
+    "path": "third_party/EUPE/eupe/__init__.py",
+    "bytes": 197,
+    "sha256": "c54ce0c52445eb58372f0ae7e2bb2631ad5c5b3069b3f48df1f6fea3b3908254"
+  },
+  {
+    "path": "third_party/EUPE/eupe/configs/__init__.py",
+    "bytes": 391,
+    "sha256": "c7a45b713ae3450e6a1d2cf6fcec0db03b8df3898cb161d75e1a8541afd7c4c0"
+  },
+  {
+    "path": "third_party/EUPE/eupe/configs/config.py",
+    "bytes": 7675,
+    "sha256": "6c4515c848761b5e37b33b5fd784d79e6ba54535101ced77ac5bb2a53ee636db"
+  },
+  {
+    "path": "third_party/EUPE/eupe/configs/ssl_default_config.yaml",
+    "bytes": 6751,
+    "sha256": "f238c842f51a07bd6bdd567214e95b6d5fd60d7d278edfa99e8ec47e4dd4cf13"
+  },
+  {
+    "path": "third_party/EUPE/eupe/data/__init__.py",
+    "bytes": 387,
+    "sha256": "75cfd4743a9639c93ec44e037c0dbbb5f2435b2e4044030fd79714a66a11cd6d"
+  },
+  {
+    "path": "third_party/EUPE/eupe/data/adapters.py",
+    "bytes": 2621,
+    "sha256": "9afc88a0380c6ed870583fbd1dd64eed6cf1a4fadd787d4dd0d4a260a8735428"
+  },
+  {
+    "path": "third_party/EUPE/eupe/data/datasets/__init__.py",
+    "bytes": 334,
+    "sha256": "8e354046c944c1da7b2f5273a8b50c96039e6d17f0ac05834c4e034a6e4d6396"
+  },
+  {
+    "path": "third_party/EUPE/eupe/data/datasets/ade20k.py",
+    "bytes": 2898,
+    "sha256": "7dea087f0ece2fc9d9f8f5336a7b8aff1581299d9ca493e7925b2fce70fa51ea"
+  },
+  {
+    "path": "third_party/EUPE/eupe/data/datasets/coco_captions.py",
+    "bytes": 2779,
+    "sha256": "46b91b98bfd193401af80c2cdfab22aa60dd7e704d29dba44e661474a891ca88"
+  },
+  {
+    "path": "third_party/EUPE/eupe/data/datasets/decoders.py",
+    "bytes": 949,
+    "sha256": "a1fe332d339aec7130198cb796e8d27d782e90a6f9ac75d4628919b3a044bc9f"
+  },
+  {
+    "path": "third_party/EUPE/eupe/data/datasets/extended.py",
+    "bytes": 1439,
+    "sha256": "e38d55142ed12a6b5655a564ff5d49f19447b645b1ab5f9113155967adcdc6fa"
+  },
+  {
+    "path": "third_party/EUPE/eupe/data/datasets/image_net.py",
+    "bytes": 11065,
+    "sha256": "9c8e948ae971eaf046e2df747afd4e6457e2e3219543f50f45b797c50a0a7eed"
+  },
+  {
+    "path": "third_party/EUPE/eupe/data/datasets/image_net_22k.py",
+    "bytes": 10219,
+    "sha256": "01bd3c4a34231aa0dc4209bc4448e82620f723c11e0552f5b9bdacbe27bcf6ab"
+  },
+  {
+    "path": "third_party/EUPE/eupe/data/datasets/nyu.py",
+    "bytes": 2569,
+    "sha256": "779c8ef92dc78f240e2dcc660a514d1033901d607f177374d1569b0d78807b61"
+  },
+  {
+    "path": "third_party/EUPE/eupe/data/loaders.py",
+    "bytes": 7481,
+    "sha256": "e98c3f06d399a8053ae24ab05c4655e6ad8590e158348fee0ba08dfc8f0f1275"
+  },
+  {
+    "path": "third_party/EUPE/eupe/data/samplers.py",
+    "bytes": 7569,
+    "sha256": "8cba6a2ef49523a23e5f1fca15371dd7d617e4b8d71c686084c41183ca283ad6"
+  },
+  {
+    "path": "third_party/EUPE/eupe/data/transforms.py",
+    "bytes": 5701,
+    "sha256": "ee5eb155d4a3e483df92a76fa5e170a7050231855be051608d1ee01e87a62fd5"
+  },
+  {
+    "path": "third_party/EUPE/eupe/distributed/__init__.py",
+    "bytes": 690,
+    "sha256": "94019337a2dd942832c331f4e57b40de9e73a6d408b03dcc274cec08fdb43fa5"
+  },
+  {
+    "path": "third_party/EUPE/eupe/distributed/torch_distributed_primitives.py",
+    "bytes": 3988,
+    "sha256": "913c392ad688dac265e41c797b59f4aadbbdbc511998413ff6ce2669d228f2d7"
+  },
+  {
+    "path": "third_party/EUPE/eupe/distributed/torch_distributed_wrapper.py",
+    "bytes": 11328,
+    "sha256": "0b3fa2f6cea2838bc818bd2d4634cce4e7b8739a3dd4b6283979fe461815334a"
+  },
+  {
+    "path": "third_party/EUPE/eupe/env/__init__.py",
+    "bytes": 933,
+    "sha256": "8bf42dfc222423e17e537e84aaed532fdc24a697f210fe5d088dca460b07ce8a"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/accumulators.py",
+    "bytes": 2651,
+    "sha256": "9723311b87f0b5fb5f3c0f0529c567784f9682dbaf033d441a7e14d0ffd6a980"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/data.py",
+    "bytes": 10576,
+    "sha256": "fc13b1e43b52471d778578df324d9209156ea47c3ce5c0436ad84a041059155f"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/checkpoint_utils.py",
+    "bytes": 1882,
+    "sha256": "84bf79c030e0ebac5023b2d8ddcced4a385221d9460520f7c807fbdcbe274eeb"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/config.py",
+    "bytes": 5268,
+    "sha256": "829cd2af8157412e15b9b8b00498d608de061dd6edf24d964c88a1299dfca7e4"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/configs/config-nyu.yaml",
+    "bytes": 1128,
+    "sha256": "23a2268f4b8e9d04333a9344bec40897ee9e151f1630c50d8cda9036f32e095f"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/data.py",
+    "bytes": 3608,
+    "sha256": "8d6b20ce1e4eb54bc4ac03fe069042181768f6772317371047b99dfe70f284d5"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/datasets/__init__.py",
+    "bytes": 174,
+    "sha256": "e2dc3edd2660e1d6c124401c122a5597590b65171b62db7ef870e1619f31cb8b"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/datasets/datasets_utils.py",
+    "bytes": 1406,
+    "sha256": "f265a5882c7621c25dc28934623e10392dba75d43e5fddec818ee954b9159cbc"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/eval.py",
+    "bytes": 7838,
+    "sha256": "93f70f653e6aecd710672949fdf95f5af12e2613b1cf4ceae06a9593a7fff642"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/loss.py",
+    "bytes": 6299,
+    "sha256": "774b948a32d705d0328e355d947e99be51a22898ee2fc35525777c8a13081b35"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/metrics.py",
+    "bytes": 3282,
+    "sha256": "3085f7ebff2ba85967ca982b7c084b146f963c1e2ae8c25bfe653ac18ee3350d"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/models/__init__.py",
+    "bytes": 8943,
+    "sha256": "f9b2524c3e891e9b7681e97381e60715c8743b330354782b403f471de45bf209"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/models/embed.py",
+    "bytes": 1697,
+    "sha256": "216b251c0e82eafeb0909f2e164e7ee11c04cb42322c789488cdf8c1364f2786"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/models/encoder.py",
+    "bytes": 4983,
+    "sha256": "eafac3a04c5dd9b910cb043e227e7107b2cc423aeb64cf4f355adf3c10c6c851"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/models/linear_head.py",
+    "bytes": 3397,
+    "sha256": "f74dfe01db47db3d7ad579eb15f684150be6a4b708d98521f3c2c90f5e0a1635"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/run.py",
+    "bytes": 4717,
+    "sha256": "8ca5088884338bc297a4891217e9cf64fdf3c13e86e6ce491789eed769a6a77d"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/schedulers.py",
+    "bytes": 10305,
+    "sha256": "3320d52e2c39b76fc8b1711e5ab62a64c678e42d081ef5ec67fe2fff387a9479"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/train.py",
+    "bytes": 10345,
+    "sha256": "c98479fbe78ce8ad9fa1fc98b837a0d269eef405c82dd1d708c6cf3e3c2284e8"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/transforms.py",
+    "bytes": 13482,
+    "sha256": "cb073af4c9a8527b1a1cb4885f4bb5380691ddd7723c64b3654905c136625de0"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/utils.py",
+    "bytes": 2885,
+    "sha256": "c39e9f467eedbeb66b82eaee764081d878ca6c0295c9c131733dd7b09577f709"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/depth/visualization_utils.py",
+    "bytes": 5525,
+    "sha256": "6aa7fab6c2f90db22116c7dfbc41665cb4467d647550a180fb246fb6d99d9520"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/helpers.py",
+    "bytes": 2710,
+    "sha256": "ca8c9cef78419ad4a1c9115205b375a54aa121903ef26c5f73a6e75ebe1c74c3"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/knn.py",
+    "bytes": 16163,
+    "sha256": "8ffa5dc67b08cdd22931eeeece288ff7fc2c38056362f958b320278a356e9db5"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/metrics/__init__.py",
+    "bytes": 407,
+    "sha256": "c4fa047b84a9fcf1e1009256db2ef0981077242520b5c6e60df20c484c7e1e6d"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/metrics/classification.py",
+    "bytes": 13743,
+    "sha256": "66f46d7b1cfeb7087d1d323adaaa0a526681d49c1f68be6b332d6b4c7189f921"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/results.py",
+    "bytes": 7658,
+    "sha256": "f61d19c4e9fa04c7a69b883bf4cfeeb28a0a86dc83f303f610f970f331190be5"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/segmentation/config.py",
+    "bytes": 3882,
+    "sha256": "4f58e390c8b86583f9221b6e6dbeaa6ca0b10cf5c5a6570fd76db05caec0cfb0"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/segmentation/configs/config-ade20k-linear-training.yaml",
+    "bytes": 1340,
+    "sha256": "847f5fe578dabb1dc8fb99ba34b26593eca46b9b29b3d460c14d47a1a185845b"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/segmentation/eval.py",
+    "bytes": 5059,
+    "sha256": "61134315c039d9679184acca97e3d03c10244f26462421cbf6f87bcaf043c144"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/segmentation/inference.py",
+    "bytes": 6643,
+    "sha256": "ea29cf5efdb6ded5cfaebc89cbf0218ebe5bec01db575a753dc1332f31845eef"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/segmentation/loss.py",
+    "bytes": 10445,
+    "sha256": "4629dd9194f572354e5d75aa1ccaa5aca4e37060d58c564ddd51fb105d1f1f51"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/segmentation/metrics.py",
+    "bytes": 5979,
+    "sha256": "ac425586d3fb9cd69e91138721929bbcb837d5192d43790e77c0f3fdac211d8d"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/segmentation/models/__init__.py",
+    "bytes": 4432,
+    "sha256": "bb23763c83046a9d54a7150e5e77085dc54c8ba866881104cb574914e3dba930"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/segmentation/models/heads/__init__.py",
+    "bytes": 174,
+    "sha256": "e2dc3edd2660e1d6c124401c122a5597590b65171b62db7ef870e1619f31cb8b"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/segmentation/models/heads/linear_head.py",
+    "bytes": 3393,
+    "sha256": "4f9a498f3e08d44677b1797aca1d0846cb9d5fafe37764f2c115154117585206"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/segmentation/run.py",
+    "bytes": 2921,
+    "sha256": "bdf921c9db48b714dabca2ffb4e408d7f06a6cb7b1db7e0e579a6a595397b5fc"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/segmentation/schedulers.py",
+    "bytes": 7112,
+    "sha256": "8fa9d2a0392a9dae0ccdd3e331f745ccbc47036ff906a94d4814ab548231ef66"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/segmentation/train.py",
+    "bytes": 11747,
+    "sha256": "762bad94197d8026df8aadead4019c3d8bf7a8c3189a380622e0564c01d6473a"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/segmentation/transforms.py",
+    "bytes": 18449,
+    "sha256": "8ccd0670c842c5ed86adde8d55bfa2bc8d6d86250d5b25fe542ae690e56951ef"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/setup.py",
+    "bytes": 2495,
+    "sha256": "d2b8a6c7dbea1543642e324e2666076c0c71095ce1726acf6dc46a7e6f09b94c"
+  },
+  {
+    "path": "third_party/EUPE/eupe/eval/utils.py",
+    "bytes": 10782,
+    "sha256": "399a3f588bcf782f65ccbbfc6fa1abb67a5c79896441ebacfb2fc484ef92ad46"
+  },
+  {
+    "path": "third_party/EUPE/eupe/hub/backbones.py",
+    "bytes": 11406,
+    "sha256": "c4acab9f307020b3ea4304720f017327961aa6893d6e05d76aad4415d5fa2094"
+  },
+  {
+    "path": "third_party/EUPE/eupe/hub/utils.py",
+    "bytes": 229,
+    "sha256": "30bca7cfce2b3acc758510eab13051dfbad33274c9134a3596efce0919a12168"
+  },
+  {
+    "path": "third_party/EUPE/eupe/layers/__init__.py",
+    "bytes": 562,
+    "sha256": "70c5b259cee1b521c2b632a9e2bec1cc0c3c26fbc0709bf363b5368c6a1a596c"
+  },
+  {
+    "path": "third_party/EUPE/eupe/layers/attention.py",
+    "bytes": 6307,
+    "sha256": "be739d79aaa2e017218ab8664610ac38a47cb238948b3582164793046f83e6fb"
+  },
+  {
+    "path": "third_party/EUPE/eupe/layers/block.py",
+    "bytes": 10391,
+    "sha256": "f14a611a64e10d28ddba3a8dd120664f4c43f629022f6dd06440562204fa995b"
+  },
+  {
+    "path": "third_party/EUPE/eupe/layers/ffn_layers.py",
+    "bytes": 2599,
+    "sha256": "20b43257f8e7431e60f943440b28efd1666c9b920219a92752e3909d05c8b4c0"
+  },
+  {
+    "path": "third_party/EUPE/eupe/layers/fp8_linear.py",
+    "bytes": 4999,
+    "sha256": "7c2a7507e64d4d95f21ae4e9005f9f84a77e653fd959731bd40542fd8267b217"
+  },
+  {
+    "path": "third_party/EUPE/eupe/layers/layer_scale.py",
+    "bytes": 809,
+    "sha256": "2989df5ccd417d871671d16323ae80d3e4ce6c2acfad82614c778212f5f2dce7"
+  },
+  {
+    "path": "third_party/EUPE/eupe/layers/patch_embed.py",
+    "bytes": 2885,
+    "sha256": "eea001338c21457d81a2896e429c467008c0c3ce5bed42a9a99be41d25ce70c7"
+  },
+  {
+    "path": "third_party/EUPE/eupe/layers/rms_norm.py",
+    "bytes": 732,
+    "sha256": "e52695b9a7a7939b65c672b3f576f88dd0f7a2de87dbca1b3a3cafdb64e0de52"
+  },
+  {
+    "path": "third_party/EUPE/eupe/layers/rope_position_encoding.py",
+    "bytes": 5315,
+    "sha256": "31c00b6d6099ae8da9febeb891cfa803975fc841e9b98267cd718e8f8819285d"
+  },
+  {
+    "path": "third_party/EUPE/eupe/logging/__init__.py",
+    "bytes": 6229,
+    "sha256": "9feddda29958bf0ae090f4d61799d480db154bcb4a876be8c315c5682abced8e"
+  },
+  {
+    "path": "third_party/EUPE/eupe/logging/helpers.py",
+    "bytes": 6655,
+    "sha256": "e6d572b21e3ee5c19e70efc601ba835757b7f8151b49e96d50ebf5743d4cf1db"
+  },
+  {
+    "path": "third_party/EUPE/eupe/models/__init__.py",
+    "bytes": 3333,
+    "sha256": "ca63c7133a9670d38a075c5d90c94b5904a9645f583623ebe453526dc1647c83"
+  },
+  {
+    "path": "third_party/EUPE/eupe/models/convnext.py",
+    "bytes": 13117,
+    "sha256": "2a2ffa179c6c12dcb1e250818f7b5792906a5edac5374757f92e304f7b312336"
+  },
+  {
+    "path": "third_party/EUPE/eupe/models/vision_transformer.py",
+    "bytes": 15089,
+    "sha256": "1a19c69d51070faede3150ca0686eae9ac6368321db42ef2b2f828b0bb512587"
+  },
+  {
+    "path": "third_party/EUPE/eupe/run/init.py",
+    "bytes": 993,
+    "sha256": "d277836eedf8c6355c098d81dc0c47fdcfbaa3517614125a0d2f7e5c3fcaeab2"
+  },
+  {
+    "path": "third_party/EUPE/eupe/run/submit.py",
+    "bytes": 6801,
+    "sha256": "a33d331ece122f8a23fa2cc6a88ad52298918a7683c506451c23b539c0a041b5"
+  },
+  {
+    "path": "third_party/EUPE/eupe/utils/__init__.py",
+    "bytes": 388,
+    "sha256": "bd8529c4cef2e3be27a19e2a3313d1f4d6034681163621ef4d200046b20ae8f9"
+  },
+  {
+    "path": "third_party/EUPE/eupe/utils/cluster.py",
+    "bytes": 2813,
+    "sha256": "afc2dfe8de4b59fd5eaa23788afb2b90e6abd40ff22d4af7d1e467028ec431fb"
+  },
+  {
+    "path": "third_party/EUPE/eupe/utils/custom_callable.py",
+    "bytes": 1351,
+    "sha256": "01802c66c9700b34f5ad87d25a9ba818cfaa6254cb424fdef4e615b0710967ac"
+  },
+  {
+    "path": "third_party/EUPE/eupe/utils/dtype.py",
+    "bytes": 1081,
+    "sha256": "bd1acc763d80915d78c52c1715b39262f8c9ed381cda729e47fa9844d335f275"
+  },
+  {
+    "path": "third_party/EUPE/eupe/utils/utils.py",
+    "bytes": 3907,
+    "sha256": "fe93c9c26a6b7cbf2424b4746e08b4b156b093a12ad5ef228cc39c4d7f98130e"
+  },
+  {
+    "path": "third_party/EUPE/hubconf.py",
+    "bytes": 369,
+    "sha256": "6defb811db6fcd02a7ed68e72731f0256baf3e3b72b8b1380805bca2aee6cfb9"
+  },
+  {
+    "path": "third_party/EUPE/pyproject.toml",
+    "bytes": 725,
+    "sha256": "9941c9a8249aa6df0eeb57938bfc8e936945117536f07d1c5b6bd65e734f093e"
+  },
+  {
+    "path": "third_party/EUPE/requirements.txt",
+    "bytes": 84,
+    "sha256": "602b4e7e725a6711570a55ac9bd3dda02bb6da3af5034c853aa922f853dff9eb"
+  },
+  {
+    "path": "third_party/EUPE/setup.py",
+    "bytes": 2536,
+    "sha256": "721daba67ec86aafbabf09d91ba22550db1aa1841cbe391d6bd12f05ebbc3755"
+  },
+  {
+    "path": "weights/eupe/EUPE-ViT-S.pt",
+    "bytes": 133753463,
+    "sha256": "1e2c5adf0ccad08c3a63195381afca29631372a2f173b4315fb9306f31598083"
+  }
+]

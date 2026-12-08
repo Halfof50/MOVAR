@@ -1,0 +1,48 @@
+# --- 비밀 값 (절대 커밋 금지) ---
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# --- Python ---
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# --- Node / 프론트엔드 ---
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# --- 모델 가중치 (용량이 커서 GitHub에 올리지 않음) ---
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npy
+
+# --- 로그 / 임시 파일 ---
+*.log
+logs/
+tmp/
+.cache/
+
+# --- OS / 에디터 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# --- Claude Code ---
+.claude/
+.github

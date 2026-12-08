@@ -1,0 +1,74 @@
+{
+  "mode": "trial",
+  "source_script": "scripts/finetune_eupe_v7_focal_weighted.py",
+  "model": "MOVAREUPE ViT-S/16 (official pretrained backbone + new heads)",
+  "initial_checkpoint": "weights/eupe/EUPE-ViT-S.pt",
+  "finetuned_blocks": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "input_resolution": [
+    512,
+    512
+  ],
+  "preprocessing": "LongestMaxSize(512) -> PadIfNeeded(512,center) -> Normalize",
+  "augmentation": "V7 original: flip/rotation/mild brightness or CLAHE",
+  "optimizer": "AdamW",
+  "scheduler": "CosineAnnealingLR",
+  "min_lr": 1e-06,
+  "backbone_lr": 2.5633671301119473e-05,
+  "head_lr": 0.0002563367130111947,
+  "weight_decay": 0.0002245660602985112,
+  "focal_gamma": 1.0,
+  "focal_alpha": {
+    "value_1": [
+      0.3096114013161562,
+      1.126807511516086,
+      1.0060453479703613,
+      1.5575357391973965
+    ],
+    "value_2": [
+      0.9208424889398142,
+      0.6452322343872033,
+      0.6848359968476083,
+      1.749089279825374
+    ],
+    "value_3": [
+      0.742141654433123,
+      0.626743368071867,
+      0.9559780175927496,
+      1.675136959902261
+    ],
+    "value_4": [
+      0.1555896063855675,
+      0.8401550383919559,
+      1.4483592913668017,
+      1.5558960638556751
+    ],
+    "value_5": [
+      0.44691605714267363,
+      0.7045834719874373,
+      0.9313609768073358,
+      1.9171394940625532
+    ],
+    "value_6": [
+      0.2759606569854159,
+      0.53676028662698,
+      1.0143815943362415,
+      2.1728974620513624
+    ]
+  },
+  "sampler": "shuffle=True, no oversampling",
+  "max_epochs": 15,
+  "patience": 5,
+  "batch_size": 4,
+  "accumulation_steps": 4,
+  "effective_batch_size": 16,
+  "num_workers": 2,
+  "objective": "mean of six per-head validation macro F1 (grades 0..3)",
+  "selection_split": "val",
+  "test_split": "NOT USED",
+  "seed": 42
+}

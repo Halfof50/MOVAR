@@ -1,0 +1,18 @@
+python: 3.14.7
+platform: Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43
+packages on AI developer computer (for reference, not a portable lockfile):
+torch==2.14.1
+torchvision==0.29.1
+timm==NOT FOUND
+numpy==2.5.3
+Pillow==12.3.0
+albumentations==2.0.8
+opencv-python==NOT FOUND
+opencv-python-headless==5.0.0.93
+scikit-learn==1.9.1
+pandas==3.0.6
+fastapi==0.147.0
+uvicorn==0.54.0
+python-multipart==0.0.32
+einops==NOT FOUND
+safetensors==NOT FOUND
